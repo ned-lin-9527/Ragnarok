@@ -237,7 +237,7 @@
   function markdown(r) {
     const rows = runs(r).map(x => `| ${runJob(x)} | ${data.skills[x.id].name}（${x.id}） | Lv ${x.from === x.to ? x.to : `${x.from}→${x.to}`} | ${x.free ? '不扣點' : x.point} |`);
     const head = ctx.kind === 'second' ? `${ctx.first.name} Job ${state.c} 轉職 → ${ctx.job.name} Job ${state.l}` : `${ctx.job.name} Job ${state.c}`;
-    return `${head}（資料：RO 放置仙境資訊站，查詢 ${data.queried}）\n\n| Job Lv | 技能（ID） | 等級 | 累計點數 |\n| --- | --- | --- | --- |\n${rows.join('\n')}\n`;
+    return `${head}（資料：諾倫放置資訊站，查詢 ${data.queried}）\n\n| Job Lv | 技能（ID） | 等級 | 累計點數 |\n| --- | --- | --- | --- |\n${rows.join('\n')}\n`;
   }
 
   function detail(r) {

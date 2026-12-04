@@ -155,7 +155,7 @@ def main() -> None:
         by_type[row[1]].append(row)
 
     out = [
-        "# RO 放置仙境：458 件裝備逐件保留判定",
+        "# 諾倫放置：458 件裝備逐件保留判定",
         "",
         "**最後查證：2026-10-22**。來源為 [RO-idle 裝備資料庫](https://ro-idle.app/info/database?type=equipment)及每列直達頁；本檔由同日逐件查證的資料快照產生。",
         "",

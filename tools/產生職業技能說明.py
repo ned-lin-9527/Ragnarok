@@ -152,7 +152,7 @@ for job in DATA['jobs']:
     own = [sid for sid in tree if sid not in base_nodes or (reborn_of and tree[sid] != base_nodes[sid])]
     if job['id'] == 'supernovice':
         own = [sid for sid in own if sid not in ('NV_BASIC', 'NV_FIRSTAID')]
-    lines = [f"# RO 放置仙境：{job['name']}技能說明", '', f"**最後查證：{DATA['queried']}**", '',
+    lines = [f"# 諾倫放置：{job['name']}技能說明", '', f"**最後查證：{DATA['queried']}**", '',
              f"依[資訊站技能資料庫](https://ro-idle.app/info/database?type=skills)與[{job['name']}職業頁](https://ro-idle.app/info/database?type=jobs&id={job['id']})整理。表中最高等級、前置與可用狀態屬已查證資料；「可學」只代表資料庫允許學習，不等於放置版能施放或值得配點。「放置版重點」是依技能描述整理的操作摘要，不代表傷害或收益實測。各級數值、SP、詠唱、冷卻、武器與材料限制請點技能名稱核對。", '']
     if reborn_of:
         changed = [sid for sid in own if sid in base_nodes]
@@ -182,7 +182,7 @@ tree_ids = {node['id'] for job in DATA['jobs'] for node in job['skillTree']}
 homun_ids = {sid for sid in SKILLS if sid.startswith(('HAMI_', 'HFLI_', 'HLIF_', 'HVAN_'))}
 # 沒有等級上限的條目是內部狀態（如 BERSERK_RECOVERY），不在資訊站公開的技能清單。
 other_ids = {sid for sid in SKILLS if 'maxLv' in SKILLS[sid]} - tree_ids - homun_ids
-other_lines = ['# RO 放置仙境：資料庫其他技能', '', f"**最後查證：{DATA['queried']}**", '',
+other_lines = ['# 諾倫放置：資料庫其他技能', '', f"**最後查證：{DATA['queried']}**", '',
                '以下技能見於[資訊站技能資料庫](https://ro-idle.app/info/database?type=skills)，但沒有列入任何玩家職業技能樹，也不是上表的生命體技能。不能據此認定玩家可以投入 Job 點數學習。', '',
                '| 技能（ID） | 最高 Lv | 類型 |', '| --- | ---: | --- |']
 other_lines += [f"| {link(sid)} | {SKILLS[sid]['maxLv']} | {KIND.get(SKILLS[sid]['kind'], SKILLS[sid]['kind'])} |" for sid in sorted(other_ids)]
