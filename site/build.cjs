@@ -114,7 +114,8 @@ function layout({ title, description, body, page = 'home' }) {
 <body data-page="${page}"><a class="skip-link" href="#main">跳至主要內容</a>
 <header class="site-header"><div class="header-inner"><a class="brand" href="${prefix}index.html" aria-label="諾倫放置攻略首頁"><span class="brand-mark" aria-hidden="true">R<span>/</span></span><span class="brand-name">諾倫放置<span>玩家攻略索引</span></span></a>
 <nav class="top-nav" aria-label="主選單"><a href="${prefix}index.html#roles">職業攻略</a><a href="${prefix}index.html#skill-guides">職業技能</a><a href="${prefix}skills.html"${page === 'tool' ? ' aria-current="page"' : ''}>技能模擬器</a><a href="${prefix}index.html#equipment">裝備分析</a><a href="${prefix}index.html#how-to-read">閱讀須知</a><a class="github-link" href="${repo}" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav></div></header>
-${body}<footer class="site-footer"><div><strong>諾倫放置攻略手冊</strong><p>非官方玩家整理。攻略會隨遊戲資料與實測更新，使用前請核對最後查證日期。</p></div><div class="footer-links"><a href="https://ro-idle.app/info" target="_blank" rel="noopener noreferrer">遊戲資訊站 ↗</a><a href="${repo}" target="_blank" rel="noopener noreferrer">原始資料與回報 ↗</a></div></footer>
+<div class="closure-notice" role="note"><strong>遊戲已關服</strong><span>北歐神話：諾倫放置已於 2026-12-16 00:00（台北時間）關閉，資訊站連結已失效。本站內容停在 p7.36（2026-12-14），僅供留存與參考。</span></div>
+${body}<footer class="site-footer"><div><strong>諾倫放置攻略手冊</strong><p>非官方玩家整理。遊戲已於 2026-12-16 關服，攻略不再更新，內容以各篇最後查證日期為準。</p></div><div class="footer-links"><a href="https://ro-idle.app/info" target="_blank" rel="noopener noreferrer">遊戲資訊站 ↗</a><a href="${repo}" target="_blank" rel="noopener noreferrer">原始資料與回報 ↗</a></div></footer>
 </body></html>`;
 }
 

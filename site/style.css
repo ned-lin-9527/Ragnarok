@@ -38,3 +38,4 @@
 .sk-rules{margin-top:20px;padding:14px 18px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:13px}.sk-rules summary{font-weight:800;cursor:pointer}.sk-rules a{color:var(--blue)}
 @media(max-width:1040px){.sk-layout{grid-template-columns:1fr}.sk-side{position:static;max-height:none}}
 @media(max-width:760px){.sim-banner{grid-template-columns:auto 1fr}.sim-banner b{display:none}.sim-banner>span:not(.card-type){grid-column:1/-1}.sk-jobs{grid-template-columns:1fr;padding:12px}.sk-grid{display:flex;flex-direction:column;overflow:visible}.sk-card.linked:before{display:none}.sk-meter{border-left:0;padding:0}.sk-tools{justify-content:flex-start}}
+.closure-notice{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;justify-content:center;padding:11px 20px;background:var(--orange-soft);color:var(--navy);border-bottom:1px solid #f5c8b4;font-size:14px;line-height:1.6;text-align:center}.closure-notice strong{color:#b4441d}
